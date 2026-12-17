@@ -195,41 +195,41 @@
     }
   },
   "8.6": {
-    "version": "8.6.0",
+    "version": "8.6.1",
     "preview": false,
     "build": 2,
     "files": {
       "cli-linux-aarch64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-cli-linux-aarch64.tar.gz",
-        "sha256": "8c4c4194c359da7eebec17cac4ac00ee4f34a588a2e076ad9cd3bcde1864430f"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-cli-linux-aarch64.tar.gz",
+        "sha256": "e6f22d64a296ea33c261538fffca84e6e33f47b068941f75500a7e64a56e9b4c"
       },
       "cli-linux-x86_64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-cli-linux-x86_64.tar.gz",
-        "sha256": "ef23421e8b87e16ba280f5b63085b074386305a75fc4b6845540e8352636e829"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-cli-linux-x86_64.tar.gz",
+        "sha256": "74714b8d2a57dfc21aa755d684e5ab9a0d1a3964216f434c946dff829a6a17b8"
       },
       "cli-macos-aarch64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-cli-macos-aarch64.tar.gz",
-        "sha256": "6232086af4342b1a57e48e40fea1eac695e63b97feab26b96e70f66e94d70539"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-cli-macos-aarch64.tar.gz",
+        "sha256": "7e0b1612b138e536686c41e8bbebf8bf80831fce9b0ddf36e65f5b692616dd30"
       },
       "cli-macos-x86_64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-cli-macos-x86_64.tar.gz",
-        "sha256": "210839c9ab5773783b926a39f854544f55a0794cd718141c74e96bfd11d48fc2"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-cli-macos-x86_64.tar.gz",
+        "sha256": "f222dd544218928f355a30f9c4462482e324dc66b1f3c647ef4c5085012f8cf9"
       },
       "fpm-linux-aarch64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-fpm-linux-aarch64.tar.gz",
-        "sha256": "28ecc1242882007f72479976ff88ea1142e5edb8ae666ba948afb3e3686471ac"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-fpm-linux-aarch64.tar.gz",
+        "sha256": "7ddc681834eac8a61568f6b05091bf48c07e29820e5115055c9aacfdcea36e46"
       },
       "fpm-linux-x86_64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-fpm-linux-x86_64.tar.gz",
-        "sha256": "87bfc94576ecef89d93e6fdf65b817697eafe1405490dfcd808bd8fb1a7c797d"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-fpm-linux-x86_64.tar.gz",
+        "sha256": "41e679b7629116b08d0c26706a1c25060089181704796c4710e5d47109bb8602"
       },
       "fpm-macos-aarch64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-fpm-macos-aarch64.tar.gz",
-        "sha256": "f3ae02d789feb390c9126d14ac5c0e25e0b1d959539aa824b4e6cc8feab1412c"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-fpm-macos-aarch64.tar.gz",
+        "sha256": "639255882fe80cbbcc8ff3a554740241790a29c152e172e5236ba8adece77cbf"
       },
       "fpm-macos-x86_64": {
-        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.0-b2/php-8.6.0-fpm-macos-x86_64.tar.gz",
-        "sha256": "2aa087fa2d700569126d3e885cf35e1d57b31c61fe164e989df3b5f57edd8988"
+        "url": "https://github.com/n1crack/anvil-php/releases/download/php-8.6.1-b2/php-8.6.1-fpm-macos-x86_64.tar.gz",
+        "sha256": "f2baa9c8cf8d7710030e7fbc7106523122d2e93fb661b70c11a5fb13c19acd94"
       }
     }
   }
